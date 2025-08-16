@@ -1,0 +1,4 @@
+# Hashes of file build rules.
+0dfdf67c80bbb8256c1d49e24dadef02 autotest/logs
+42a74a3b61a32a3e02f0f2e606f87b8e autotest_include.h
+c0034198efa97d76930e430d996e2c8e benchmark_include.h

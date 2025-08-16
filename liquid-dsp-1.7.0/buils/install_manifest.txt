@@ -1,0 +1,4 @@
+/usr/local/lib/libliquid.1.7.0.dylib
+/usr/local/lib/libliquid.1.dylib
+/usr/local/lib/libliquid.dylib
+/usr/local/include/liquid/liquid.h
